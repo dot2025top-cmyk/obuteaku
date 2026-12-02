@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Obuteaku Stitches - Stitching your style perfectly | Ojoto, Anambra</title>
-<meta name="description" content="Obuteaku Stitches - Stitching your style perfectly. Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State. Male, Female & Children wears.">
+<meta name="description" content="Obuteaku Stitches - Stitching your style perfectly. Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State.">
 <style>
 :root{--blue:#0B2A8A;--blue2:#0A1F66;--gold:#C9A86A;--goldL:#EAF0FF;--white:#FFFDFA;--black:#111}
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
@@ -14,8 +14,7 @@ header{position:sticky;top:0;z-index:99;background:var(--blue2);color:white;padd
 .logoBox img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);background:white}
 .search{flex:1;max-width:420px;display:flex;gap:6px}
 .input{width:100%;padding:11px;border-radius:10px;border:2px solid #DCE6FF;font-size:13px;background:white;margin-top:6px}
-select.input{cursor:pointer}
-textarea.input{min-height:70px}
+select.input{cursor:pointer} textarea.input{min-height:70px}
 .btn{padding:9px 13px;border-radius:10px;border:2px solid var(--blue);font-weight:800;font-size:11px;cursor:pointer;background:white;color:var(--blue)}
 .btn-w{background:var(--blue);color:white}.btn-g{background:var(--gold);color:#000;border-color:var(--gold)}.btn-red{background:#D32F2F;color:white;border-color:#D32F2F}
 .cart{background:var(--gold);color:#000;padding:7px 13px;border-radius:20px;font-weight:900;font-size:11px}
@@ -55,12 +54,10 @@ textarea.input{min-height:70px}
 </style>
 </head>
 <body>
-
 <div class="announce" id="announceBar">🔥 SPECIAL OFFER: 10% OFF All Native Wears This Week - Order on WhatsApp Now!</div>
-
 <header>
 <div class="logoBox">
-<img src="logo.jpg" onerror="this.src='https://via.placeholder.com/100?text=O'" alt="Obuteaku">
+<img id="headerLogo" src="logo.jpg" onerror="this.src='https://via.placeholder.com/100?text=O'" alt="Obuteaku">
 <div><b id="shopName">OBUTEAKU STITCHES</b><br><i style="color:var(--gold);font-size:11px" id="shopMotto">Stitching your style perfectly</i><br><span style="font-size:10px">📍 Ojoto, Idemili South, Anambra</span></div>
 </div>
 <div class="search"><input id="search" class="input" style="margin:0" placeholder="Search e.g Agbada, Gown, School Uniform..."><button class="btn btn-w" onclick="doSearch()">Search</button></div>
@@ -72,63 +69,43 @@ textarea.input{min-height:70px}
 <button class="btn btn-g" onclick="openAdmin()">⚙️ Admin</button>
 </div>
 </header>
-
 <div class="nav" id="nav"></div>
-
 <div class="wrap">
-<!-- HOME -->
 <div id="v-home">
-<div class="card blue"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><img src="logo.jpg" onerror="this.style.display='none'" style="width:110px;height:110px;border-radius:50%;border:4px solid var(--gold);object-fit:cover"><div style="flex:1;min-width:220px"><h2 id="heroTitle">OBUTEAKU STITCHES<br><span style="color:var(--gold);font-size:14px">Stitching your style perfectly</span></h2><p id="heroSub" style="font-size:12px;color:#DCE6FF;margin-top:6px">Male • Female • Children — Corporate Outfits • Traditional Attire • School Uniforms & More</p><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><span class="badge bgold" id="totalBadge">0 CLOTHES</span><span class="badge bblue" id="maleBadge">0 MALE</span><span class="badge bgold" id="femaleBadge">0 FEMALE</span><span class="badge bwhite" id="childBadge">0 CHILDREN</span><span class="badge bred" id="offerBadge">0 SPECIAL OFFERS</span></div></div></div>
+<div class="card blue"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><img id="heroLogo" src="logo.jpg" onerror="this.style.display='none'" style="width:110px;height:110px;border-radius:50%;border:4px solid var(--gold);object-fit:cover;background:white"><div style="flex:1;min-width:220px"><h2 id="heroTitle">OBUTEAKU STITCHES<br><span style="color:var(--gold);font-size:14px">Stitching your style perfectly</span></h2><p id="heroSub" style="font-size:12px;color:#DCE6FF;margin-top:6px">Male • Female • Children — Corporate Outfits • Traditional Attire • School Uniforms & More</p><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><span class="badge bgold" id="totalBadge">0 CLOTHES</span><span class="badge bblue" id="maleBadge">0 MALE</span><span class="badge bgold" id="femaleBadge">0 FEMALE</span><span class="badge bwhite" id="childBadge">0 CHILDREN</span><span class="badge bred" id="offerBadge">0 SPECIAL OFFERS</span></div></div></div>
 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:12px"><button class="btn btn-g" onclick="switchTab('shop')">🛍️ Shop All</button><button class="btn btn-w" onclick="openMeasure()">📏 Send Measurement</button><a id="waHero" href="https://wa.me/2348037134358" target="_blank"><button class="btn" style="background:#25D366;color:white;border-color:#25D366">💬 WhatsApp Us</button></a></div></div>
-
 <div class="card"><h3>Shop By Category</h3><div class="grid g3" style="margin-top:10px" id="catCards"></div></div>
-
-<div class="card gold"><h3>🔥 Special Offers - Limited Time</h3><p style="font-size:11px">These are discounted. Admin can mark any product as Special Offer.</p><div class="grid g4" style="margin-top:10px" id="offerGrid"></div></div>
-
+<div class="card gold"><h3>🔥 Special Offers - Limited Time</h3><p style="font-size:11px">Admin can mark any product as Special Offer.</p><div class="grid g4" style="margin-top:10px" id="offerGrid"></div></div>
 <div class="card"><h3>⭐ New & Featured</h3><div class="grid g4" style="margin-top:10px" id="homeGrid"></div></div>
-
 <div class="grid g3">
 <div class="card"><h3>👔 Male</h3><p style="font-size:11px">Agbada, Senator, Native, Corporate, Caphtan</p><button class="btn btn-w" style="margin-top:8px" onclick="filterCat('Male','all')">View Male →</button></div>
 <div class="card"><h3>👗 Female</h3><p style="font-size:11px">Gown, Ankara, Caphtan, Corporate, Native</p><button class="btn btn-w" style="margin-top:8px" onclick="filterCat('Female','all')">View Female →</button></div>
 <div class="card"><h3>🧒 Children</h3><p style="font-size:11px">School Uniforms, Native, Party Wears, Casual</p><button class="btn btn-w" style="margin-top:8px" onclick="filterCat('Children','all')">View Children →</button></div>
 </div>
-
 <div class="card"><h3>📍 Visit Us</h3><p style="font-size:12px;line-height:1.8" id="addressText">Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State<br>WhatsApp: <b>08037134358</b> • <b>+2348037134358</b><br>Open: Mon - Sat, 8am - 7pm</p><a href="https://wa.me/2348037134358?text=Hello%20Obuteaku%20Stitches%2C%20I%20want%20to%20sew" target="_blank"><button class="btn btn-g" style="margin-top:8px">Chat on WhatsApp</button></a></div>
 </div>
-
-<!-- SHOP -->
 <div id="v-shop" class="hidden">
 <div class="card blue"><h3>SHOP ALL <button class="btn btn-g" onclick="openMeasure()">📏 Custom Sew</button></h3>
 <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
 <select id="fGender" class="input" style="max-width:140px" onchange="updateSubFilter();renderShop()"><option value="all">All Gender</option><option>Male</option><option>Female</option><option>Children</option></select>
 <select id="fSub" class="input" style="max-width:180px" onchange="renderShop()"><option value="all">All Sub-Category</option></select>
 <select id="fSort" class="input" style="max-width:160px" onchange="renderShop()"><option value="new">Newest First</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="offer">Special Offers Only</option></select>
-</div>
-<div id="subChips" style="margin-top:8px"></div>
-</div><div class="grid g4" id="shopGrid"></div></div>
-
-<!-- PRODUCT -->
+</div><div id="subChips" style="margin-top:8px"></div></div><div class="grid g4" id="shopGrid"></div></div>
 <div id="v-product" class="hidden"><div class="card"><button class="btn" onclick="switchTab('home')">← Back</button></div><div class="grid g2" id="productDetail"></div><div class="card"><h3>You May Also Like</h3><div class="grid g4" id="relatedGrid"></div></div></div>
-
-<!-- CART -->
 <div id="v-cart" class="hidden"><div class="grid g2"><div class="card"><h3>Cart</h3><div id="cartList"></div></div><div class="card gold"><h3>Checkout</h3><div id="cartTotal" style="margin-top:8px;font-weight:900"></div><input id="cName" class="input" placeholder="Full Name"><input id="cPhone" class="input" placeholder="Your WhatsApp Number"><textarea id="cNote" class="input" placeholder="Note / Delivery address (optional)"></textarea><button class="btn btn-w" style="width:100%;margin-top:8px" onclick="placeOrder()">Place Order via WhatsApp</button><div id="orderResult"></div></div></div></div>
-
-<!-- WISHLIST -->
 <div id="v-wishlist" class="hidden"><div class="card"><h3>❤️ My Wishlist</h3><div class="grid g4" id="wishGrid"></div></div></div>
 </div>
-
 <div class="footer"><b>OBUTEAKU STITCHES</b> - Stitching your style perfectly<br>Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State<br>WhatsApp: <a href="https://wa.me/2348037134358">08037134358</a> | © 2026 Obuteaku Stitches. All Rights Reserved.</div>
 
-<!-- MEASUREMENT MODAL -->
 <div class="modal" id="measureModal"><div class="modalBox">
 <div style="display:flex;justify-content:space-between"><h3 style="color:var(--blue)">📏 Send Your Measurement</h3><button class="btn" onclick="closeMeasure()">X</button></div>
-<p style="font-size:11px;margin-top:6px">Fill your measurement, it will go directly to Admin WhatsApp. No data is stored online - frontend only.</p>
+<p style="font-size:11px;margin-top:6px">Fill your measurement, it will go directly to Admin WhatsApp.</p>
 <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><button class="btn btn-w" onclick="setMGender('Male')">👔 Male</button><button class="btn" onclick="setMGender('Female')">👗 Female</button><button class="btn" onclick="setMGender('Children')">🧒 Children</button></div>
 <select id="mStyle" class="input"><option>Select Style / Sub-Category</option></select>
 <input id="mName" class="input" placeholder="Your Full Name *">
 <input id="mPhone" class="input" placeholder="Your WhatsApp Number *">
 <select id="mFabric" class="input"><option>Atiku White</option><option>Atiku Cream</option><option>Cashmere Black</option><option>Senator Navy</option><option>Linen Beige</option><option>Ankara Luxury</option><option>Crepe Emerald</option><option>Silk Wine</option><option>School Uniform Material</option><option>Other - I will discuss on WhatsApp</option></select>
-<textarea id="mDetails" class="input" placeholder="Describe style you want, e.g. Agbada with gold embroidery, long gown..."></textarea>
+<textarea id="mDetails" class="input" placeholder="Describe style you want..."></textarea>
 <h4 style="margin-top:8px">Measurements (inches) - Fill what you know</h4>
 <div id="measureForm" class="measureGrid" style="margin-top:8px"></div>
 <label style="font-size:11px;font-weight:800">Delivery Date Needed</label><input id="mDate" type="date" class="input">
@@ -137,12 +114,16 @@ textarea.input{min-height:70px}
 <div id="measureResult"></div>
 </div></div>
 
-<!-- ADMIN MODAL -->
 <div class="modal" id="adminModal"><div class="modalBox">
 <div style="display:flex;justify-content:space-between"><h3 style="color:var(--blue)">⚙️ Admin - Obuteaku</h3><button class="btn" onclick="closeAdmin()">X</button></div>
 <div id="adminLogin"><p style="font-size:12px;margin-top:8px">Enter admin username and password.</p><input id="adminUser" class="input" placeholder="Username"><input id="adminPass" class="input" type="password" placeholder="Password"><button class="btn btn-w" style="width:100%;margin-top:8px" onclick="checkAdmin()">Unlock Admin</button><p style="font-size:10px;color:#888;margin-top:6px">Demo: Admin / Aku2026</p></div>
 <div id="adminPanel" class="hidden">
 <h4 style="margin-top:10px">🏪 Shop Settings - Edit Anything</h4>
+<label style="font-size:10px;font-weight:800">🏷️ SHOP LOGO - Admin Can Change It Here</label>
+<img id="logoPreview" src="logo.jpg" onerror="this.src='https://via.placeholder.com/100?text=O'" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);display:block;margin:6px 0;background:white">
+<input id="logoFile" class="input" type="file" accept="image/*" onchange="previewLogo(event)">
+<input id="logoLink" class="input" placeholder="Or paste Logo Image Link">
+<div style="display:flex;gap:6px"><button class="btn btn-g" style="flex:1" onclick="saveLogo()">💾 Save New Logo</button><button class="btn" onclick="removeLogo()">Reset Logo</button></div>
 <label style="font-size:10px;font-weight:800">Business Name</label><input id="editShopName" class="input">
 <label style="font-size:10px;font-weight:800">Motto</label><input id="editMotto" class="input">
 <label style="font-size:10px;font-weight:800">Announcement Bar (Special Offer Text)</label><input id="editAnnounce" class="input">
@@ -150,10 +131,8 @@ textarea.input{min-height:70px}
 <label style="font-size:10px;font-weight:800">Address</label><textarea id="editAddress" class="input"></textarea>
 <label style="font-size:10px;font-weight:800">Hero Subtitle</label><input id="editHeroSub" class="input">
 <button class="btn btn-w" style="margin-top:8px" onclick="saveSettings()">Save Settings</button>
-
 <h4 style="margin-top:16px">📂 Categories - Add / Remove Sub-Category</h4>
 <div class="adminRow"><select id="catGender" class="input"><option>Male</option><option>Female</option><option>Children</option></select><input id="catNew" class="input" placeholder="New Sub-Category e.g Agbada, School Uniform"><button class="btn btn-g" style="width:100%" onclick="addCategory()">+ Add Sub-Category</button><div id="catList" style="margin-top:8px"></div></div>
-
 <h4 style="margin-top:14px">➕ Add New Product - Unlimited</h4>
 <div class="adminRow">
 <input id="newName" class="input" placeholder="Product Name e.g Male Agbada 1">
@@ -167,18 +146,14 @@ textarea.input{min-height:70px}
 <input id="newDesc" class="input" placeholder="Description">
 <button class="btn btn-g" style="width:100%;margin-top:8px" onclick="addProduct()">+ Add Product</button>
 </div>
-
 <h4>All Products - <span id="adminCount"></span> <button class="btn" onclick="renderAdminList()">Refresh</button></h4>
 <div style="display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap"><input id="adminSearch" class="input" style="flex:1" placeholder="Search products in admin..." oninput="renderAdminList()"><select id="adminFilter" class="input" style="max-width:140px" onchange="renderAdminList()"><option value="all">All</option><option>Male</option><option>Female</option><option>Children</option><option value="offer">Offers Only</option></select></div>
 <div id="adminList" class="grid g2"></div>
 <div style="display:flex;gap:6px;margin-top:12px;flex-wrap:wrap"><button class="btn" onclick="exportData()">⬇️ Export Backup</button><button class="btn" onclick="document.getElementById('importFile').click()">⬆️ Import Backup</button><input type="file" id="importFile" accept=".json" style="display:none" onchange="importData(event)"><button class="btn btn-red" onclick="resetData()">🔄 Reset to Default</button><button class="btn btn-w" onclick="saveAll()">💾 Save All & Close</button><button class="btn" onclick="logoutAdmin()">Log Out</button></div>
 </div></div></div>
-
-<!-- EDIT MODAL -->
 <div class="modal" id="editModal"><div class="modalBox"><div style="display:flex;justify-content:space-between"><h3 style="color:var(--blue)">✏️ Edit Product</h3><button class="btn" onclick="closeEditModal()">X</button></div><div id="editSingle"></div></div></div>
-
 <script>
-const DEFAULT_SETTINGS={shopName:"OBUTEAKU STITCHES",motto:"Stitching your style perfectly",announce:"🔥 SPECIAL OFFER: 10% OFF All Native Wears This Week - Order on WhatsApp Now!",whatsapp:"2348037134358",address:"Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State",heroSub:"Male • Female • Children — Corporate Outfits • Traditional Attire • School Uniforms & More"};
+const DEFAULT_SETTINGS={shopName:"OBUTEAKU STITCHES",motto:"Stitching your style perfectly",logo:"logo.jpg",announce:"🔥 SPECIAL OFFER: 10% OFF All Native Wears This Week - Order on WhatsApp Now!",whatsapp:"2348037134358",address:"Opposite St. Patrick School, by Igwe Gerald Street, Ojoto, Idemili South, Anambra State",heroSub:"Male • Female • Children — Corporate Outfits • Traditional Attire • School Uniforms & More"};
 let settings=JSON.parse(localStorage.getItem('obuteaku_settings')||JSON.stringify(DEFAULT_SETTINGS));
 let categories=JSON.parse(localStorage.getItem('obuteaku_cats')||JSON.stringify({Male:["Agbada","Senator","Native Wear","Caphtan","Corporate","Three Piece"],Female:["Gown","Ankara","Caphtan","Native Wear","Corporate","Skirt & Blouse"],Children:["School Uniform","Native Wear","Party Wear","Casual","Ankara","Suits"]}));
 let products=JSON.parse(localStorage.getItem('obuteaku_products')||JSON.stringify([
@@ -191,14 +166,19 @@ let products=JSON.parse(localStorage.getItem('obuteaku_products')||JSON.stringif
 ]));
 let cart=JSON.parse(localStorage.getItem('obuteaku_cart')||'[]');
 let wishlist=JSON.parse(localStorage.getItem('obuteaku_wish')||'[]');
-let tempNewImg='',tempEditImg='';
+let tempNewImg='',tempEditImg='',tempLogo='';
 function saveProducts(){localStorage.setItem('obuteaku_products',JSON.stringify(products))}
 function saveSettingsToStorage(){localStorage.setItem('obuteaku_settings',JSON.stringify(settings))}
 function saveCats(){localStorage.setItem('obuteaku_cats',JSON.stringify(categories))}
 function saveCart(){localStorage.setItem('obuteaku_cart',JSON.stringify(cart))}
 function saveWish(){localStorage.setItem('obuteaku_wish',JSON.stringify(wishlist))}
 function fmt(n){return '₦'+Number(n||0).toLocaleString()}
-function applySettings(){document.getElementById('shopName').innerText=settings.shopName;document.getElementById('shopMotto').innerText=settings.motto;document.getElementById('announceBar').innerText=settings.announce;document.getElementById('heroTitle').innerHTML=settings.shopName+'<br><span style="color:var(--gold);font-size:14px">'+settings.motto+'</span>';document.getElementById('heroSub').innerText=settings.heroSub;document.getElementById('addressText').innerHTML=settings.address+'<br>WhatsApp: <b>0'+settings.whatsapp.slice(3)+'</b> • <b>+'+settings.whatsapp+'</b><br>Open: Mon - Sat, 8am - 7pm';document.getElementById('waHero').href='https://wa.me/'+settings.whatsapp;const m=products.filter(p=>p.gender==='Male').length,f=products.filter(p=>p.gender==='Female').length,c=products.filter(p=>p.gender==='Children').length,o=products.filter(p=>p.offer).length;document.getElementById('totalBadge').innerText=products.length+' CLOTHES';document.getElementById('maleBadge').innerText=m+' MALE';document.getElementById('femaleBadge').innerText=f+' FEMALE';document.getElementById('childBadge').innerText=c+' CHILDREN';document.getElementById('offerBadge').innerText=o+' SPECIAL OFFERS';document.title=settings.shopName+' - '+settings.motto;}
+function applySettings(){
+  let logoSrc=settings.logo||"logo.jpg";
+  let hLogo=document.getElementById('headerLogo'); if(hLogo) hLogo.src=logoSrc;
+  let heroLogo=document.getElementById('heroLogo'); if(heroLogo) heroLogo.src=logoSrc;
+  let prev=document.getElementById('logoPreview'); if(prev) prev.src=logoSrc;
+  document.getElementById('shopName').innerText=settings.shopName;document.getElementById('shopMotto').innerText=settings.motto;document.getElementById('announceBar').innerText=settings.announce;document.getElementById('heroTitle').innerHTML=settings.shopName+'<br><span style="color:var(--gold);font-size:14px">'+settings.motto+'</span>';document.getElementById('heroSub').innerText=settings.heroSub;document.getElementById('addressText').innerHTML=settings.address+'<br>WhatsApp: <b>0'+settings.whatsapp.slice(3)+'</b> • <b>+'+settings.whatsapp+'</b><br>Open: Mon - Sat, 8am - 7pm';document.getElementById('waHero').href='https://wa.me/'+settings.whatsapp;const m=products.filter(p=>p.gender==='Male').length,f=products.filter(p=>p.gender==='Female').length,c=products.filter(p=>p.gender==='Children').length,o=products.filter(p=>p.offer).length;document.getElementById('totalBadge').innerText=products.length+' CLOTHES';document.getElementById('maleBadge').innerText=m+' MALE';document.getElementById('femaleBadge').innerText=f+' FEMALE';document.getElementById('childBadge').innerText=c+' CHILDREN';document.getElementById('offerBadge').innerText=o+' SPECIAL OFFERS';document.title=settings.shopName+' - '+settings.motto;}
 function renderNav(){document.getElementById('nav').innerHTML=`<div class="t active" onclick="switchTab('home')">HOME ${products.length}</div><div class="t" onclick="switchTab('shop')">SHOP ALL</div><div class="t" onclick="filterCat('Male','all')">👔 MALE</div><div class="t" onclick="filterCat('Female','all')">👗 FEMALE</div><div class="t" onclick="filterCat('Children','all')">🧒 CHILDREN</div><div class="t gold" onclick="switchTab('shop');document.getElementById('fSort').value='offer';renderShop()">🔥 SPECIAL OFFERS</div><div class="t gold" onclick="openMeasure()">📏 MEASUREMENT</div>`}
 function switchTab(id){document.querySelectorAll('[id^=v-]').forEach(e=>e.classList.add('hidden'));document.getElementById('v-'+id).classList.remove('hidden');window.scrollTo(0,0);if(id==='home')renderHome();if(id==='shop')renderShop();if(id==='cart')renderCart();if(id==='wishlist')renderWishlist()}
 function isWish(id){return wishlist.includes(id)}
@@ -215,21 +195,22 @@ function updateCount(){document.getElementById('cartCount').innerText=`Cart: ${c
 function renderCart(){document.getElementById('cartList').innerHTML=cart.length?cart.map((c,i)=>`<div class="list"><div><b>${c.name}</b><br>${fmt(c.price)} x ${c.qty} = ${fmt(c.price*c.qty)}</div><button class="btn" onclick="cart.splice(${i},1);saveCart();renderCart();updateCount()">X</button></div>`).join(''):'Cart is empty';let total=cart.reduce((s,c)=>s+c.price*c.qty,0);document.getElementById('cartTotal').innerHTML=`Total: ${fmt(total)}`;updateCount()}
 function renderWishlist(){document.getElementById('wishGrid').innerHTML=wishlist.length?products.filter(p=>wishlist.includes(p.id)).map(p=>prodCard(p)).join(''):'No wishlist yet. Tap 🤍 on any product.'}
 function placeOrder(){if(!cart.length)return alert('Cart empty');let name=document.getElementById('cName').value.trim();if(!name)return alert('Enter your name');let phone=document.getElementById('cPhone').value.trim();let note=document.getElementById('cNote').value;let total=cart.reduce((s,c)=>s+c.price*c.qty,0);let msg=encodeURIComponent(`Hello Obuteaku Stitches! New Order from ${name} (${phone})\n${cart.map(c=>c.name+' x'+c.qty+' = '+fmt(c.price*c.qty)).join('\n')}\nTotal: ${fmt(total)}\nNote: ${note}\nAddress: ${settings.address}`);document.getElementById('orderResult').innerHTML=`<div class="card blue">Order Ready ${name}! Total ${fmt(total)}</div><a href="https://wa.me/${settings.whatsapp}?text=${msg}" target="_blank"><button class="btn btn-g" style="width:100%;margin-top:8px">Send Order to WhatsApp</button></a>`;cart=[];saveCart();renderCart();updateCount()}
-/* MEASUREMENT */
 let mGender='Male';
 function openMeasure(){document.getElementById('measureModal').classList.add('show');setMGender('Male')}
 function closeMeasure(){document.getElementById('measureModal').classList.remove('show')}
 function setMGender(g){mGender=g;let subs=categories[g]||[];document.getElementById('mStyle').innerHTML=subs.map(s=>`<option>${s}</option>`).join('');let fields=[['Full Length','Full Length'],['Top Length','Top Length'],['Shoulder','Shoulder'],['Sleeve Length','Sleeve Length'],['Round Sleeve','Round Sleeve'],['Chest / Bust','Chest / Bust'],['Neck','Neck'],['Waist','Waist'],['Hip','Hip'],['Lap','Lap'],['Knee','Knee'],['Ankle','Ankle']];if(g==='Children')fields=[['Age','Age'],['Full Length','Full Length'],['Shoulder','Shoulder'],['Chest','Chest'],['Waist','Waist'],['Hip','Hip']];document.getElementById('measureForm').innerHTML=fields.map(([k,l])=>`<div><label style="font-size:10px;font-weight:800">${l}</label><input id="mm_${k}" class="input" placeholder="e.g 32"></div>`).join('')}
-function sendMeasurement(){let name=document.getElementById('mName').value.trim(),phone=document.getElementById('mPhone').value.trim();if(!name||!phone)return alert('Enter your name and WhatsApp number');let style=document.getElementById('mStyle').value,fabric=document.getElementById('mFabric').value,details=document.getElementById('mDetails').value,date=document.getElementById('mDate').value;let measures=[];document.querySelectorAll('[id^=mm_]').forEach(inp=>{if(inp.value)measures.push(inp.id.replace('mm_','')+': '+inp.value+'"')});let msg=encodeURIComponent(`Hello Obuteaku Stitches! I want CUSTOM SEW\n\nName: ${name}\nPhone: ${phone}\nCategory: ${mGender}\nStyle: ${style}\nFabric: ${fabric}\nDelivery Date: ${date||'Not specified'}\nDetails: ${details||'Standard'}\n\nMEASUREMENTS (inches):\n${measures.join('\n')||'I will send later on WhatsApp'}\n\nAddress: ${settings.address}`);document.getElementById('measureResult').innerHTML=`<a href="https://wa.me/${settings.whatsapp}?text=${msg}" target="_blank"><button class="btn btn-g" style="width:100%;margin-top:10px;padding:13px">✅ Click Here To Send To Admin WhatsApp (${settings.whatsapp})</button></a><p style="font-size:11px;margin-top:6px">Your measurement will open WhatsApp directly to Admin.</p>`;window.open('https://wa.me/'+settings.whatsapp+'?text='+msg,'_blank')}
-/* ADMIN */
+function sendMeasurement(){let name=document.getElementById('mName').value.trim(),phone=document.getElementById('mPhone').value.trim();if(!name||!phone)return alert('Enter your name and WhatsApp number');let style=document.getElementById('mStyle').value,fabric=document.getElementById('mFabric').value,details=document.getElementById('mDetails').value,date=document.getElementById('mDate').value;let measures=[];document.querySelectorAll('[id^=mm_]').forEach(inp=>{if(inp.value)measures.push(inp.id.replace('mm_','')+': '+inp.value+'"')});let msg=encodeURIComponent(`Hello Obuteaku Stitches! I want CUSTOM SEW\n\nName: ${name}\nPhone: ${phone}\nCategory: ${mGender}\nStyle: ${style}\nFabric: ${fabric}\nDelivery Date: ${date||'Not specified'}\nDetails: ${details||'Standard'}\n\nMEASUREMENTS (inches):\n${measures.join('\n')||'I will send later on WhatsApp'}\n\nAddress: ${settings.address}`);document.getElementById('measureResult').innerHTML=`<a href="https://wa.me/${settings.whatsapp}?text=${msg}" target="_blank"><button class="btn btn-g" style="width:100%;margin-top:10px;padding:13px">✅ Click Here To Send To Admin WhatsApp (${settings.whatsapp})</button></a>`;window.open('https://wa.me/'+settings.whatsapp+'?text='+msg,'_blank')}
 function openAdmin(){document.getElementById('adminModal').classList.add('show');document.getElementById('adminLogin').classList.remove('hidden');document.getElementById('adminPanel').classList.add('hidden')}
 function closeAdmin(){document.getElementById('adminModal').classList.remove('show')}
-function checkAdmin(){let u=document.getElementById('adminUser').value.trim(),p=document.getElementById('adminPass').value;if(u==='Admin'&&p==='Aku2026'){document.getElementById('adminLogin').classList.add('hidden');document.getElementById('adminPanel').classList.remove('hidden');document.getElementById('editShopName').value=settings.shopName;document.getElementById('editMotto').value=settings.motto;document.getElementById('editAnnounce').value=settings.announce;document.getElementById('editWhatsApp').value=settings.whatsapp;document.getElementById('editAddress').value=settings.address;document.getElementById('editHeroSub').value=settings.heroSub;syncNewSub();renderCatList();renderAdminList()}else alert('Wrong username or password')}
+function checkAdmin(){let u=document.getElementById('adminUser').value.trim(),p=document.getElementById('adminPass').value;if(u==='Admin'&&p==='Aku2026'){document.getElementById('adminLogin').classList.add('hidden');document.getElementById('adminPanel').classList.remove('hidden');document.getElementById('editShopName').value=settings.shopName;document.getElementById('editMotto').value=settings.motto;document.getElementById('editAnnounce').value=settings.announce;document.getElementById('editWhatsApp').value=settings.whatsapp;document.getElementById('editAddress').value=settings.address;document.getElementById('editHeroSub').value=settings.heroSub;document.getElementById('logoPreview').src=settings.logo||"logo.jpg";syncNewSub();renderCatList();renderAdminList()}else alert('Wrong username or password')}
 function logoutAdmin(){document.getElementById('adminPanel').classList.add('hidden');document.getElementById('adminLogin').classList.remove('hidden')}
+function previewLogo(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(){tempLogo=r.result;document.getElementById('logoPreview').src=tempLogo};r.readAsDataURL(f)}
+function saveLogo(){let link=document.getElementById('logoLink').value.trim();if(tempLogo)settings.logo=tempLogo;else if(link)settings.logo=link;else return alert('Pick a logo picture first');saveSettingsToStorage();applySettings();alert('Logo saved!')}
+function removeLogo(){settings.logo="logo.jpg";tempLogo='';saveSettingsToStorage();applySettings();alert('Logo reset to logo.jpg')}
 function saveSettings(){settings.shopName=document.getElementById('editShopName').value||settings.shopName;settings.motto=document.getElementById('editMotto').value||settings.motto;settings.announce=document.getElementById('editAnnounce').value||settings.announce;settings.whatsapp=document.getElementById('editWhatsApp').value||settings.whatsapp;settings.address=document.getElementById('editAddress').value||settings.address;settings.heroSub=document.getElementById('editHeroSub').value||settings.heroSub;saveSettingsToStorage();applySettings();alert('Settings saved!')}
 function renderCatList(){document.getElementById('catList').innerHTML=Object.entries(categories).map(([g,subs])=>`<div style="margin-bottom:8px"><b>${g}:</b> ${subs.map(s=>`<span class="chip">${s} <span style="cursor:pointer;color:red" onclick="removeCategory('${g}','${s}')">×</span></span>`).join('')}</div>`).join('')}
 function addCategory(){let g=document.getElementById('catGender').value,v=document.getElementById('catNew').value.trim();if(!v)return alert('Enter sub-category name');if(!categories[g].includes(v))categories[g].push(v);saveCats();document.getElementById('catNew').value='';renderCatList();syncNewSub();updateSubFilter();renderHome();alert('Sub-category added: '+v)}
-function removeCategory(g,s){if(!confirm('Remove sub-category '+s+'? Products in it will remain but you must re-assign them.'))return;categories[g]=categories[g].filter(x=>x!==s);saveCats();renderCatList();syncNewSub();updateSubFilter();renderHome()}
+function removeCategory(g,s){if(!confirm('Remove sub-category '+s+'?'))return;categories[g]=categories[g].filter(x=>x!==s);saveCats();renderCatList();syncNewSub();updateSubFilter();renderHome()}
 function syncNewSub(){let g=document.getElementById('newGender').value;document.getElementById('newSub').innerHTML=(categories[g]||[]).map(s=>`<option>${s}</option>`).join('')}
 function previewNewImage(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(){tempNewImg=r.result;let im=document.getElementById('newImgPreview');im.src=r.result;im.style.display='block'};r.readAsDataURL(f)}
 function addProduct(){let name=document.getElementById('newName').value.trim();if(!name)return alert('Enter product name');let img=tempNewImg||document.getElementById('newImg').value||'https://via.placeholder.com/400x600?text=Obuteaku';let np={id:Date.now(),gender:document.getElementById('newGender').value,sub:document.getElementById('newSub').value,name:name,price:Number(document.getElementById('newPrice').value||0),oldPrice:Number(document.getElementById('newOld').value||0),stock:Number(document.getElementById('newStock').value||10),fabric:document.getElementById('newFabric').value||'Atiku',img:img,desc:document.getElementById('newDesc').value||'',offer:document.getElementById('newOffer').checked,featured:document.getElementById('newFeatured').checked};products.push(np);saveProducts();renderAdminList();renderHome();renderNav();updateSubFilter();tempNewImg='';alert('Product added!')}
@@ -244,8 +225,8 @@ function saveSingleEdit(id){let p=products.find(x=>x.id===id);p.name=document.ge
 function saveAll(){saveProducts();saveSettingsToStorage();saveCats();renderHome();renderNav();closeAdmin();alert('All saved!')}
 function exportData(){let data=JSON.stringify({settings,categories,products},null,2);let blob=new Blob([data],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='obuteaku-backup.json';a.click()}
 function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(){try{let d=JSON.parse(r.result);if(d.settings)settings=d.settings;if(d.categories)categories=d.categories;if(d.products)products=d.products;saveProducts();saveSettingsToStorage();saveCats();renderAdminList();renderHome();applySettings();alert('Imported!')}catch(err){alert('Invalid backup file')}};r.readAsText(f)}
-function resetData(){if(confirm('Reset to default? This will delete all your added products. Export first if you need backup.')){localStorage.removeItem('obuteaku_products');localStorage.removeItem('obuteaku_settings');localStorage.removeItem('obuteaku_cats');location.reload()}}
+function resetData(){if(confirm('Reset to default? Export first if you need backup.')){localStorage.removeItem('obuteaku_products');localStorage.removeItem('obuteaku_settings');localStorage.removeItem('obuteaku_cats');location.reload()}}
 renderNav();renderHome();updateSubFilter();renderShop();updateCount();setMGender('Male');
 </script>
 </body>
-  </html>
+</html>
